@@ -1,0 +1,37 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #fce4ec;
+    color: #444;
+}
+
+#inicio {
+    background-color: #e91e63;
+    color: white;
+    padding: 80px 0;
+}
+
+.content-card {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+
+section h2 {
+    font-family: 'Playfair Display', serif; 
+    color: #e91e63;
+    border-bottom: 2px solid #f8bbd0;
+}
+
+.nav-link:hover {
+    color: #ffd1dc !important;
+    text-decoration: underline;
+}
+
+
+strong {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.2rem;
+    color: #c2185b;
+}
